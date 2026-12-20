@@ -17,5 +17,5 @@ _refs=$(cat)
 if ! printf '%s\n' "$_refs" | grep -q 'refs/tags/'; then
   exit 0
 fi
-printf '%s\n' "$_refs" | npx --yes "github:rello-platform/scripts#v0.20.0" tag-dist-gate
-npx --yes "github:rello-platform/scripts#v0.20.0" check-lockfile-ssh
+printf '%s\n' "$_refs" | npx --yes "github:rello-platform/scripts#v0.22.0" tag-dist-gate
+npx --yes "github:rello-platform/scripts#v0.22.0" check-lockfile-ssh
